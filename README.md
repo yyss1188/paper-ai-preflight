@@ -1,3 +1,5 @@
+![Paper AI Preflight — Catch AI Writing Errors Before Submission](cover.png)
+
 # Paper AI Preflight · 英文论文交付前纠错审查
 
 [中文](#中文) · [English](#english) · [修改示例 / Before and after](#examples) · [SKILL.md](SKILL.md)
