@@ -1,0 +1,4 @@
+interface:
+  display_name: "英文论文交付前 AI 纠错审查"
+  short_description: "交付前检查英文论文的修饰语、术语依据和方法段落的上下文，给出英文修改建议"
+  default_prompt: "请用 $paper-ai-preflight 对这篇英文论文做交付前审查，核查术语用法，逐项给出英文修改建议并列出待确认问题。"
